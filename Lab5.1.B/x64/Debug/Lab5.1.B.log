@@ -1,0 +1,25 @@
+﻿  FuzzyNumber.cpp
+  main.cpp
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.h(13,47): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'FuzzyNumber.cpp')
+  
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.h(18,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'FuzzyNumber.cpp')
+  
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.h(19,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'FuzzyNumber.cpp')
+  
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.cpp(6,56): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.cpp(16,38): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.cpp(21,38): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.h(13,47): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.h(18,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.h(19,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+  Generating Code...
+  Lab5.1.B.vcxproj -> C:\Student\Lab5.1.B\x64\Debug\Lab5.1.B.exe

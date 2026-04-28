@@ -1,0 +1,21 @@
+﻿  UnitTest5.1.B.cpp
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.h(27,47): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.B.cpp')
+  
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.h(32,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.B.cpp')
+  
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.h(33,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.B.cpp')
+  
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.cpp(6,56): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.B.cpp')
+  
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.cpp(16,38): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.B.cpp')
+  
+C:\Student\Lab5.1.B\Lab5.1.B\FuzzyNumber.cpp(21,38): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.B.cpp')
+  
+     Creating library C:\Student\Lab5.1.B\x64\Debug\UnitTest5.1.B.lib and object C:\Student\Lab5.1.B\x64\Debug\UnitTest5.1.B.exp
+  UnitTest5.1.B.vcxproj -> C:\Student\Lab5.1.B\x64\Debug\UnitTest5.1.B.dll
